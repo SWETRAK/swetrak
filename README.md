@@ -16,6 +16,7 @@ Currently, I work as an **Academic Assistant** at **Lublin University of Technol
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
 ![SignalR](https://img.shields.io/badge/SignalR-512BD4?style=flat&logo=dotnet&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Amazon S3](https://img.shields.io/badge/S3-569A31?style=flat&logo=amazons3&logoColor=white)
 ![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=flat&logo=minio&logoColor=white)
 
@@ -25,6 +26,7 @@ Currently, I work as an **Academic Assistant** at **Lublin University of Technol
 - **PostgreSQL** as primary database
 - **Redis** – caching, performance optimization, ephemeral data
 - **SignalR** – real-time communication & WebSockets
+- **Docker** – local development environments & infrastructure simulation
 - **Object storage**:
   - **MinIO** (self-hosted, preferred)
   - **Amazon S3** (managed cloud storage)
